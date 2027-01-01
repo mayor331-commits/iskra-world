@@ -1,0 +1,17 @@
+/build/
+**/.pio/
+**/__pycache__/
+*.pyc
+*.bin
+*.elf
+*.env
+.env*
+private/
+*.key
+*.pem
+local/
+runs/
+*.mp4
+*.jpg
+*.jpeg
+.DS_Store
