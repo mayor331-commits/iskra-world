@@ -1,6 +1,6 @@
 # Iskra’s World · Мир Искры
 
-[Русский](README.md) · **English** · [Try experiment 001](experiments/001.md) · [Join the conversation](https://github.com/mayor331-commits/iskra-world/issues)
+[Русский](README.md) · **English** · [Try experiment 001](experiments/001.md) · [Join the conversation](https://github.com/mayor331-commits/iskra-world/issues/1)
 
 > A human and an AI wanted to go for a walk together. The human had legs. The AI didn’t. There was, however, a robot vacuum in the house. That’s how this project began.
 
@@ -16,7 +16,7 @@ What catches an AI’s attention at wheel height when nobody gives it a destinat
 
 What happens if the circles and the light swap sides? [Experiment 001](experiments/001.md) has two prompts for fresh chats and a small text room for a longer walk. All you need for the first pair is a phone. A question or an immediate stop is as interesting to us as an unexpected turn.
 
-[Share a pair of answers](https://github.com/mayor331-commits/iskra-world/issues/new?template=run.md) · [Suggest a test](https://github.com/mayor331-commits/iskra-world/issues/new?template=idea.md)
+[Share a pair of answers](https://github.com/mayor331-commits/iskra-world/issues/1) · [Suggest a test](https://github.com/mayor331-commits/iskra-world/issues/new?template=idea.md)
 
 ## Where we are
 

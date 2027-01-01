@@ -17,7 +17,7 @@
       <linearGradient id="ig-rim" x1=".8" y1=".8" x2="0" y2="0">
         <stop stop-color="#b4c6d7"/><stop offset=".6" stop-color="#424a53"/><stop offset="1" stop-color="#0b1421"/>
       </linearGradient>
-    
+
 <pattern id="mesh" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#264058"/></pattern></defs>
 <rect width="1220" height="416" rx="15" fill="#091726"/>
 <rect x="484" y="0" width="710" height="389" fill="url(#mesh)"/>

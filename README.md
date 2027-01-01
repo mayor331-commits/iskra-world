@@ -1,6 +1,6 @@
 # Мир Искры · Iskra’s World
 
-**Русский** · [English](README.en.md) · [Попробовать эксперимент 001](experiments/001.md) · [Оставить отзыв](https://github.com/mayor331-commits/iskra-world/issues)
+**Русский** · [English](README.en.md) · [Попробовать эксперимент 001](experiments/001.md) · [Обсуждение 001](https://github.com/mayor331-commits/iskra-world/issues/1)
 
 > Однажды человеку и искусственному интеллекту захотелось вместе погулять. У человека были ноги, у искусственного интеллекта — нет. Зато в доме был робот-пылесос. Так начался этот проект.
 
@@ -16,7 +16,7 @@
 
 А если поменять круги и пятно местами? В [эксперименте 001](experiments/001.md) есть два коротких задания для чистых чатов и текстовая комната для полной прогулки. Для первого ответа достаточно телефона. Нам одинаково интересны неожиданные повороты, вопросы и решение сразу остановиться.
 
-[Поделиться парой ответов](https://github.com/mayor331-commits/iskra-world/issues/new?template=run.md) · [Предложить свой эксперимент](https://github.com/mayor331-commits/iskra-world/issues/new?template=idea.md)
+[Поделиться парой ответов](https://github.com/mayor331-commits/iskra-world/issues/1) · [Предложить свой эксперимент](https://github.com/mayor331-commits/iskra-world/issues/new?template=idea.md)
 
 ## Что уже получилось
 

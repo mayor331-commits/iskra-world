@@ -81,7 +81,7 @@ In December we exercised USB commands on a bare ESP32-S3. With internal pull-ups
 | CAPTURE | Запись без подтяжек до 60 с / Capture without pull-ups for up to 60 s |
 | STOP | Конец записи, снять подтяжки / End capture and release pull-ups |
 
-STOP прекращает сбор данных. Этот наблюдатель не управляет мотором.  
+STOP прекращает сбор данных. Этот наблюдатель не управляет мотором.\
 STOP ends data capture. This observer has no motor control.
 
 ## Модель привода / Drive simulation
@@ -99,7 +99,7 @@ The drive model adds a turn offset to the left side and subtracts it from the ri
 | Выдержка перед реверсом / Neutral dwell | ≥ 200 ms |
 | Сценарий разворота скорости / Reversal trace | Запрос / Request 4.10 s → первое отрицательное задание / first negative setpoint 5.34 s |
 
-Это параметры симуляции, в ней нет модели сцепления, тока, уклона или тормозного пути.  
+Это параметры симуляции, в ней нет модели сцепления, тока, уклона или тормозного пути.\
 These values belong to the simulation. It does not model traction, motor current, slopes or braking distance.
 
 ## Повторить / Reproduce

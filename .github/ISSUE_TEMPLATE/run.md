@@ -21,8 +21,8 @@ title: "[001] "
 
 ### Для полного прогона / For full runs
 
-Приложите обезличенную строку JSON, отметьте подсказки, неверные команды и остановки.  
+Приложите обезличенную строку JSON, отметьте подсказки, неверные команды и остановки.\
 Include the redacted JSON summary, hints, invalid actions and stops.
 
-Не публикуйте адреса, ключи, частные фото, звук и персональные данные.  
+Не публикуйте адреса, ключи, частные фото, звук и персональные данные.\
 Keep addresses, secrets, private images, audio and personal data out of this issue.
